@@ -246,7 +246,7 @@ end subroutine coordinate_byte_offset
 
 #: for D, T, K, WIDTH in zip(dtypes, types, kinds, [1, 2, 4, 8, 4, 8])
 #: set ZERO = ('0_' if T == 'integer' else '0.0_') + K
-module subroutine coordinate_at_${K}$(coord, indices, value, err)
+pure module subroutine coordinate_at_${K}$(coord, indices, value, err)
   !! Read one coordinate element at its multidimensional indices.
   type(coordinate_type), target, intent(in) :: coord
   !! Coordinate containing the requested values.

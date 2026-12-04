@@ -1,3 +1,4 @@
+#:tombi schema.strict = false
 name = "nc4f"
 version = "0.1.0"
 license = "MIT"
@@ -88,3 +89,11 @@ assignment = "add"
 
 [extra.fformat.files]
 extensions = ["f90", "inc", "fypp"]
+
+[extra.fdoc]
+project = "My Fortran Project"
+src_dir = ["./src"]
+display = ["public", "private"]
+
+[extra.prefix_decorator]
+fpm_args = ["--profile", "macos-homebrew-release"]

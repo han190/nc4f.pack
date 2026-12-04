@@ -476,7 +476,7 @@ pure module subroutine validate_definition(name, dtype, dims, atts, err)
   end do
 end subroutine validate_definition
 
-subroutine validate_storage_(storage, dtype, dims, atts, err)
+pure subroutine validate_storage_(storage, dtype, dims, atts, err)
   type(storage_type), intent(in) :: storage
   integer(c_int), intent(in) :: dtype
   type(dimension_type), intent(in) :: dims(:)

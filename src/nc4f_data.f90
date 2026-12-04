@@ -336,42 +336,42 @@ interface
     integer :: index
   end function coordinate_index
 
-  module subroutine coordinate_at_int8(coord, indices, value, err)
+  pure module subroutine coordinate_at_int8(coord, indices, value, err)
     type(coordinate_type), target, intent(in) :: coord
     integer, intent(in) :: indices(:)
     integer(int8), intent(out) :: value
     type(error_type), intent(out), optional :: err
   end subroutine coordinate_at_int8
 
-  module subroutine coordinate_at_int16(coord, indices, value, err)
+  pure module subroutine coordinate_at_int16(coord, indices, value, err)
     type(coordinate_type), target, intent(in) :: coord
     integer, intent(in) :: indices(:)
     integer(int16), intent(out) :: value
     type(error_type), intent(out), optional :: err
   end subroutine coordinate_at_int16
 
-  module subroutine coordinate_at_int32(coord, indices, value, err)
+  pure module subroutine coordinate_at_int32(coord, indices, value, err)
     type(coordinate_type), target, intent(in) :: coord
     integer, intent(in) :: indices(:)
     integer(int32), intent(out) :: value
     type(error_type), intent(out), optional :: err
   end subroutine coordinate_at_int32
 
-  module subroutine coordinate_at_int64(coord, indices, value, err)
+  pure module subroutine coordinate_at_int64(coord, indices, value, err)
     type(coordinate_type), target, intent(in) :: coord
     integer, intent(in) :: indices(:)
     integer(int64), intent(out) :: value
     type(error_type), intent(out), optional :: err
   end subroutine coordinate_at_int64
 
-  module subroutine coordinate_at_real32(coord, indices, value, err)
+  pure module subroutine coordinate_at_real32(coord, indices, value, err)
     type(coordinate_type), target, intent(in) :: coord
     integer, intent(in) :: indices(:)
     real(real32), intent(out) :: value
     type(error_type), intent(out), optional :: err
   end subroutine coordinate_at_real32
 
-  module subroutine coordinate_at_real64(coord, indices, value, err)
+  pure module subroutine coordinate_at_real64(coord, indices, value, err)
     type(coordinate_type), target, intent(in) :: coord
     integer, intent(in) :: indices(:)
     real(real64), intent(out) :: value

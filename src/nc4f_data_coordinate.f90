@@ -242,7 +242,7 @@ pure subroutine coordinate_byte_offset(coord, indices, dtype, pos, err)
   pos = location*buffer_size(dtype, 1_int64) + 1
 end subroutine coordinate_byte_offset
 
-module subroutine coordinate_at_int8(coord, indices, value, err)
+pure module subroutine coordinate_at_int8(coord, indices, value, err)
   !! Read one coordinate element at its multidimensional indices.
   type(coordinate_type), target, intent(in) :: coord
   !! Coordinate containing the requested values.
@@ -264,7 +264,7 @@ module subroutine coordinate_at_int8(coord, indices, value, err)
   call return_err(op_err, err)
 end subroutine coordinate_at_int8
 
-module subroutine coordinate_at_int16(coord, indices, value, err)
+pure module subroutine coordinate_at_int16(coord, indices, value, err)
   !! Read one coordinate element at its multidimensional indices.
   type(coordinate_type), target, intent(in) :: coord
   !! Coordinate containing the requested values.
@@ -286,7 +286,7 @@ module subroutine coordinate_at_int16(coord, indices, value, err)
   call return_err(op_err, err)
 end subroutine coordinate_at_int16
 
-module subroutine coordinate_at_int32(coord, indices, value, err)
+pure module subroutine coordinate_at_int32(coord, indices, value, err)
   !! Read one coordinate element at its multidimensional indices.
   type(coordinate_type), target, intent(in) :: coord
   !! Coordinate containing the requested values.
@@ -308,7 +308,7 @@ module subroutine coordinate_at_int32(coord, indices, value, err)
   call return_err(op_err, err)
 end subroutine coordinate_at_int32
 
-module subroutine coordinate_at_int64(coord, indices, value, err)
+pure module subroutine coordinate_at_int64(coord, indices, value, err)
   !! Read one coordinate element at its multidimensional indices.
   type(coordinate_type), target, intent(in) :: coord
   !! Coordinate containing the requested values.
@@ -330,7 +330,7 @@ module subroutine coordinate_at_int64(coord, indices, value, err)
   call return_err(op_err, err)
 end subroutine coordinate_at_int64
 
-module subroutine coordinate_at_real32(coord, indices, value, err)
+pure module subroutine coordinate_at_real32(coord, indices, value, err)
   !! Read one coordinate element at its multidimensional indices.
   type(coordinate_type), target, intent(in) :: coord
   !! Coordinate containing the requested values.
@@ -352,7 +352,7 @@ module subroutine coordinate_at_real32(coord, indices, value, err)
   call return_err(op_err, err)
 end subroutine coordinate_at_real32
 
-module subroutine coordinate_at_real64(coord, indices, value, err)
+pure module subroutine coordinate_at_real64(coord, indices, value, err)
   !! Read one coordinate element at its multidimensional indices.
   type(coordinate_type), target, intent(in) :: coord
   !! Coordinate containing the requested values.

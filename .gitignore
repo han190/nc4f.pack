@@ -9,3 +9,4 @@ benchmark/benchmark.svg
 site/
 reproducers/
 .DS_store
+.vscode

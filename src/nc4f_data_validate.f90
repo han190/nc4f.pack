@@ -266,7 +266,7 @@ module function buffer2cptr_var(var) result(cptr)
   cptr = buffer2cptr_(var%len, var%buffer, var%ptr)
 end function buffer2cptr_var
 
-function buffer2cptr_(ilen, ibuffer, iptr) result(cptr)
+pure function buffer2cptr_(ilen, ibuffer, iptr) result(cptr)
   !! Return the C address of active owned or borrowed byte storage.
   integer(int64), intent(in) :: ilen
   !! Number of stored elements.
