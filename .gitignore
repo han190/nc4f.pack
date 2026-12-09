@@ -1,12 +1,62 @@
-build/
+# fpm/CMake builds and generated data directories.
+/build/
+/data/
+/reproducers/
+/tmp/
+/temp/
+
+# Generated NetCDF datasets.
 *.nc
-data/
-*.log
-*.txt
+*.nc4
+*.cdf
+
+# Benchmark/comparison reports written in the project root.
 benchmark/benchmark.svg
+/*.csv
+/*.json
+*.log
+
+# Ignore stray text files but keep the curated ones.
+*.txt
 !requirements-docs.txt
 !CMakeLists.txt
-site/
-reproducers/
-.DS_store
-.vscode
+
+# Generated documentation site.
+/site/
+
+# Fortran/compiler and linker output outside the build directory.
+*.o
+*.obj
+*.mod
+*.smod
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# Python bytecode, local environments, and tool caches.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.fortitude_cache/
+.vscode/
+
+# Editor backups, temporary files, and macOS metadata.
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+.DS_Store
+._*
